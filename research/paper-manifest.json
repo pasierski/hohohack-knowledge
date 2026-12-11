@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "tau-bench",
+    "id": "2406.12045v1",
+    "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "authors": "Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "tau2-bench",
+    "id": "2506.07982v1",
+    "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "authors": "Victor Barres, Honghua Dong, Soham Ray, Xujie Si, Karthik Narasimhan",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "camel",
+    "id": "2503.18813v2",
+    "title": "Defeating Prompt Injections by Design",
+    "authors": "Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

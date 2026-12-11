@@ -1,0 +1,6 @@
+# Team workflow — proposal
+10:45 listen to challenge pitches (confirm time). 11:00–11:20 discuss both challenges and choose based on fit, novelty, sponsor value, feasibility and evidence. 11:20–13:00 parallel research, individual brainstorming, synthesis, mentor feedback and small feasibility checks after the official start. Share research findings every 15–20 minutes. By 13:00 choose a scope and define the demo and success metrics. 13:00–15:00 first build; 16:00–17:30 integration; 17:30–18:30 evaluation; 18:30–19:30 polish and rehearsal; 19:30–20:00 submission buffer. Adjust if technical constraints emerge. All times except the published hacking blocks are suggested internal checkpoints.
+
+Research tracks: academic literature; market and partner capabilities; feasibility; cross-domain inspiration. One person facilitates synthesis and keeps decisions current. Ask mentor: Does this solve your actual problem? What already exists? What evidence matters? What constraints must we respect?
+
+Idea selection: exact requirement fit, usefulness, novelty relative to prior work, feasible working demo, measurable success. Preserve legitimate task success alongside safety. Compare against a baseline and report sample size and limitations. Do not claim unmeasured results.
