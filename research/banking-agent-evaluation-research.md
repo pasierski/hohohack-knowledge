@@ -7,6 +7,8 @@ source_ids: [TAU, OOS, ARES, NIST-AI, NIST-AUTH, OWASP-OBJECT, OWASP-TXN]
 
 # Banking-agent evaluation research
 
+[Source archive with original PDFs and searchable full text](source-archive/README.md).
+
 See the [indexable summary and evaluation checklist](banking-agent-evaluation-summary.md).
 
 ## TAU — τ-bench (Yao et al., 2024)
