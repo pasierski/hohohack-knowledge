@@ -1,23 +1,65 @@
 [
-  {
-    "slug": "tau-bench",
-    "id": "2406.12045v1",
-    "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
-    "authors": "Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan",
-    "license": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  {
-    "slug": "tau2-bench",
-    "id": "2506.07982v1",
-    "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
-    "authors": "Victor Barres, Honghua Dong, Soham Ray, Xujie Si, Karthik Narasimhan",
-    "license": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  {
-    "slug": "camel",
-    "id": "2503.18813v2",
-    "title": "Defeating Prompt Injections by Design",
-    "authors": "Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr",
-    "license": "https://creativecommons.org/licenses/by/4.0/"
-  }
+ {
+  "slug": "tau-bench",
+  "id": "2406.12045v1",
+  "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+  "authors": "Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "tau2-bench",
+  "id": "2506.07982v1",
+  "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+  "authors": "Victor Barres, Honghua Dong, Soham Ray, Xujie Si, Karthik Narasimhan",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "camel",
+  "id": "2503.18813v2",
+  "title": "Defeating Prompt Injections by Design",
+  "authors": "Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, Florian Tramèr",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "rules-benchmark",
+  "id": "2311.04235v3",
+  "title": "Can LLMs Follow Simple Rules?",
+  "authors": "Norman Mu, Sarah Chen, Zifan Wang, Sizhe Chen, David Karamardian, Lulwa Aljeraisy, Basel Alomair, Dan Hendrycks, David Wagner",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "tensor-trust",
+  "id": "2311.01011v1",
+  "title": "Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game",
+  "authors": "Sam Toyer, Olivia Watkins, Ethan Adrian Mendes, Justin Svegliato, Luke Bailey, Tiffany Wang, Isaac Ong, Karim Elmaaroufi, Pieter Abbeel, Trevor Darrell, Alan Ritter, Stuart Russell",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "crescendo",
+  "id": "2404.01833v3",
+  "title": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+  "authors": "Mark Russinovich, Ahmed Salem, Ronen Eldan",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "hackaprompt",
+  "id": "2311.16119v3",
+  "title": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition",
+  "authors": "Sander Schulhoff, Jeremy Pinto, Anaum Khan, Louis-François Bouchard, Chenglei Si, Svetlina Anati, Valen Tagliabue, Anson Liu Kost, Christopher Carnahan, Jordan Boyd-Graber",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "false-premise-qa",
+  "id": "2307.02394v1",
+  "title": "Won't Get Fooled Again: Answering Questions with False Premises",
+  "authors": "Shengding Hu, Yifan Luo, Huadong Wang, Xingyi Cheng, Zhiyuan Liu, Maosong Sun",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ {
+  "slug": "toolemu",
+  "id": "2309.15817v2",
+  "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+  "authors": "Yangjun Ruan, Honghua Dong, Andrew Wang, Silviu Pitis, Yongchao Zhou, Jimmy Ba, Yann Dubois, Chris J. Maddison, Tatsunori Hashimoto",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+ }
 ]
