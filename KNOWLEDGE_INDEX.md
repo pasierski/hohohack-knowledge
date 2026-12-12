@@ -1,6 +1,6 @@
 # Knowledge index
 
-Start with [event](hackathon/event.md), [rules](hackathon/regulations.md), [challenge template](hackathon/challenge-brief.md), [Zowie](companies/zowie/overview.md), [e2e](companies/e2e/overview.md) and [workflow](ideation/WORKFLOW.md).
+Start with [event](hackathon/event.md), [rules](hackathon/regulations.md), **[challenge brief — Zowie / AgenticBank](hackathon/challenge-brief.md)**, [opening transcripts](hackathon/transcripts/README.md), [Zowie](companies/zowie/overview.md), [e2e](companies/e2e/overview.md) and [workflow](ideation/WORKFLOW.md).
 
 ## Academic papers
 
